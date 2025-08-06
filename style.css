@@ -1,0 +1,108 @@
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Header Styles */
+header {
+    background-color: #e23744; /* Zomato red */
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+/* Main Section */
+main {
+    background-image: url('download\ \(2\).jpg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+main #one {
+    height: 60px;
+    width: auto;
+    margin-bottom: 20px;
+    animation: popUp 1s ease-in-out;
+}
+
+main h1 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+    animation: slideIn 1.2s ease forwards;
+}
+
+main h2 {
+    font-size: 1.3rem;
+    animation: fadeIn 2s ease forwards;
+}
+
+/* Footer */
+footer {
+    background-color: #e23744;
+    padding: 20px;
+    text-align: center;
+}
+
+footer span img {
+    height: 70px;
+    margin: 0 10px;
+    transition: transform 0.3s;
+}
+
+footer span img:hover {
+    transform: scale(1.1);
+}
+
+/* Animations */
+@keyframes popUp {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideIn {
+    0% { transform: translateY(-20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+    main h1 {
+        font-size: 2rem;
+    }
+
+    main h2 {
+        font-size: 1rem;
+    }
+
+    footer span img {
+        height: 50px;
+    }
+}
